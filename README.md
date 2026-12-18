@@ -1,4 +1,4 @@
-The i2b2 documentation is available at the following link: [i2b2 Documentation] (https://docs.google.com/document/d/1T9HZcmp6iP1QXtRqa_5VCgExNWAhTZ4KDUjdLEkltGQ/)
+The i2b2 documentation is available at the following link: [i2b2 Documentation](https://docs.google.com/document/d/1T9HZcmp6iP1QXtRqa_5VCgExNWAhTZ4KDUjdLEkltGQ/)
 
 git clone https://github.com/i2b2/i2b2-docker.git
 
