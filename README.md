@@ -1,6 +1,6 @@
 The i2b2 documentation is available at the following link:
 
-https://docs.google.com/document/d/1T9HZcmp6iP1QXtRqa_5VCgExNWAhTZ4KDUjdLEkltGQ/edit?tab=t.0*heading=h.i6pkojrp7vvm__
+https://docs.google.com/document/d/1T9HZcmp6iP1QXtRqa_5VCgExNWAhTZ4KDUjdLEkltGQ/
 
 git clone https://github.com/i2b2/i2b2-docker.git
 
